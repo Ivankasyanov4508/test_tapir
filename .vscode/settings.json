@@ -1,0 +1,10 @@
+{
+  "typescript.preferences.includePackageJsonAutoImports": "auto",
+  "typescript.surveys.enabled": false,
+  "typescript.tsc.autoDetect": "off",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.validate.enable": true,
+  "vue.updateImportsOnFileMove.enabled": "prompt",
+  "vue.vitePress.supportMd": true,
+  "vue.experimentalCompileSFC": "never"
+}
